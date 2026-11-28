@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-11T17:30:49.482Z",
+  "generated_at": "2026-11-28T18:03:23.736Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1119,6 +1119,19 @@
       "last_pushed_at": "2026-11-11T17:30:48.821Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:218": {
+      "kind": "problem",
+      "id": "218",
+      "title": "Compute the Hessian Matrix",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/218",
+      "path": "problems/0218-compute-the-hessian-matrix",
+      "first_solved_at": "2026-11-28T18:03:22.767Z",
+      "last_pushed_at": "2026-11-28T18:03:22.767Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
